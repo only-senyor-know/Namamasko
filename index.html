@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b2b">
+<title>Merry Christmas — Namamasko Po!</title>
+<style>
+:root{--gold:#ffe08a;--red:#c52b3d}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font-family:Georgia,serif;text-align:center;background:radial-gradient(ellipse at 50% -10%,#287b72 0,#103b4b 42%,#061522 100%);overflow-x:hidden;isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 12% 22%,#fff8 0 1px,transparent 2px),radial-gradient(circle at 78% 18%,#ffe08a99 0 1px,transparent 2px),radial-gradient(circle at 44% 62%,#fff7 0 1px,transparent 2px);background-size:170px 150px,230px 210px,190px 180px;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.35}to{opacity:1}}
+.lights{height:18px;background:repeating-linear-gradient(90deg,transparent 0 27px,#f7d76b 28px 33px,transparent 34px 62px);filter:drop-shadow(0 0 8px #ffd978)}
+.wrap{width:min(900px,92%);margin:auto}
+header{padding:34px 12px 10px}
+.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:5px;text-transform:uppercase;color:#c2efdc}
+h1{font-size:clamp(2.4rem,8vw,4.8rem);line-height:1.05;margin:14px 0;color:var(--gold);text-shadow:0 4px 0 #79321f,0 0 24px #ffbf4d}
+header p,.sub{font:15px/1.7 Arial,sans-serif;color:#e3f2ed}
+.scene{display:flex;justify-content:center;align-items:end;gap:18px;margin:0 auto 12px}
+.tree{font-size:clamp(75px,17vw,130px);filter:drop-shadow(0 0 18px #5ed69b);animation:sway 4s ease-in-out infinite;transform-origin:bottom center}
+.tree:after{content:"✨";position:absolute;font-size:25px;animation:twinkle 1.4s ease-in-out infinite alternate}
+.scene{position:relative;filter:drop-shadow(0 12px 18px #0005)}
+.santa{font-size:clamp(45px,10vw,72px);animation:float 3s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(3deg) translateY(-5px)}}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+.card{position:relative;overflow:hidden;max-width:560px;margin:14px auto 28px;padding:clamp(20px,5vw,34px);border:1px solid rgba(255,224,138,.7);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.06));box-shadow:0 18px 60px #0007,inset 0 1px 0 #ffffff25;backdrop-filter:blur(8px);animation:cardGlow 4s ease-in-out infinite alternate}
+.card:before{content:"✦  ✧  ✦";position:absolute;top:10px;left:0;right:0;color:#ffe08a88;letter-spacing:28px;pointer-events:none;animation:twinkle 2s infinite alternate}
+@keyframes cardGlow{to{box-shadow:0 18px 70px #ffcf5b35,inset 0 1px 0 #ffffff40}}
+.namamasko{font-size:clamp(2rem,8vw,3.5rem);font-weight:bold;letter-spacing:2px;color:var(--gold);text-shadow:0 0 18px #ffae38;margin:8px 0 12px}
+.qr{display:block;width:min(100%,390px);height:auto;aspect-ratio:1;object-fit:contain;background:#fff;padding:9px;border-radius:14px;margin:18px auto 12px;box-shadow:0 8px 30px #0007}
+.scan{font:700 14px/1.6 Arial,sans-serif;color:#fff;margin:12px 0 4px}
+.sub{font-size:13px}
+.gifts{font-size:32px;letter-spacing:9px;margin:16px 0;animation:giftPulse 2s ease-in-out infinite}
+@keyframes giftPulse{50%{transform:translateY(-5px) scale(1.06);filter:drop-shadow(0 0 10px #ffcf5b)}}
+footer{padding:12px 12px 30px;color:#c4d9d2;font:13px Arial,sans-serif}
+.snow{position:fixed;top:-28px;z-index:5;pointer-events:none;color:#fff;text-shadow:0 0 8px #fff,0 0 16px #bdeaff;animation:fall linear forwards;will-change:transform,opacity}
+@keyframes fall{to{transform:translateY(112vh) translateX(var(--drift,35px)) rotate(360deg);opacity:.08}}
+/* Audio is intentionally hidden: no song title, player, controls, or playback status are shown. */
+#christmasSong{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="lights"></div>
+
+<header class="wrap">
+  <div class="eyebrow">A little Christmas magic</div>
+  <h1>Merry Christmas!</h1>
+  <p>May your holidays be filled with joy, love, and blessings.</p>
+</header>
+
+<main class="wrap">
+  <div class="scene" aria-label="Christmas decorations">
+    <div class="tree">🎄</div>
+  </div>
+
+  <section class="card">
+    <div class="namamasko">NAMAMASKO PO! 🎁</div>
+    <p class="sub">A little Christmas greeting from us. Your kindness and generosity are truly appreciated.</p>
+    <img class="qr" src="instapay-qr.jpg" alt="InstaPay QR code for Christmas gifts">
+    <p class="scan">📱 SCAN TO SEND YOUR CHRISTMAS GIFT</p>
+    <p class="sub">Scan with a supported banking or e-wallet app. Please verify the recipient details in your app before confirming any payment.</p>
+    <div class="gifts">🎁 ❤️ 🎄</div>
+  </section>
+</main>
+
+<footer>Made with ♥ for the Christmas season</footer>
+
+<!-- Background song: hidden from the visual page; autoplay is attempted on load. -->
+<audio id="christmasSong" preload="auto" autoplay playsinline>
+
+  <source src="Jingle%20Bells%20Christmas%20Song%20%28Lyrics%29.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const song = document.getElementById('christmasSong');
+const savedPositionKey = 'christmasSongPosition';
+song.volume = 1;
+song.muted = false;
+let hasStarted = false;
+let restoredPosition = false;
+
+// Restore the last saved song position whenever the website is opened again.
+function restoreSongPosition() {
+  if (restoredPosition || !Number.isFinite(song.duration)) return;
+  const saved = Number(localStorage.getItem(savedPositionKey) || 0);
+  if (saved > 0 && saved < song.duration - 1) song.currentTime = saved;
+  else if (saved >= song.duration - 1) song.currentTime = 0;
+  restoredPosition = true;
+}
+
+function saveSongPosition() {
+  if (Number.isFinite(song.currentTime) && song.currentTime > 0) {
+    localStorage.setItem(savedPositionKey, String(song.currentTime));
+  }
+}
+
+async function startChristmasSong() {
+  if (hasStarted && !song.paused) return;
+  try {
+    song.muted = false;
+    song.volume = 1;
+    await song.play();
+    hasStarted = true;
+    document.removeEventListener('pointerdown', startAfterTap);
+    document.removeEventListener('touchstart', startAfterTap);
+    document.removeEventListener('keydown', startAfterTap);
+  } catch (error) {
+    // Some browsers require a tap before allowing audible autoplay.
+  }
+}
+
+function startAfterTap() {
+  restoreSongPosition();
+  startChristmasSong();
+}
+
+song.addEventListener('loadedmetadata', () => {
+  restoreSongPosition();
+  startChristmasSong();
+}, { once: true });
+song.addEventListener('timeupdate', saveSongPosition);
+song.addEventListener('pause', saveSongPosition);
+song.addEventListener('ended', () => localStorage.setItem(savedPositionKey, '0'));
+
+// Attempt playback immediately; no countdown or startup delay.
+restoreSongPosition();
+startChristmasSong();
+document.addEventListener('pointerdown', startAfterTap);
+document.addEventListener('touchstart', startAfterTap, {passive:true});
+document.addEventListener('keydown', startAfterTap);
+
+// Stop audio when the page is hidden or exited, while keeping its last position.
+function stopChristmasSong() {
+  saveSongPosition();
+  song.pause();
+  hasStarted = false;
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) stopChristmasSong();
+});
+window.addEventListener('pagehide', stopChristmasSong);
+window.addEventListener('beforeunload', stopChristmasSong);
+
+// A denser, varied snowfall across the whole screen.
+const snowSymbols = ['❄', '❅', '❆', '✧', '•'];
+function makeSnow() {
+  const flake = document.createElement('span');
+  flake.className = 'snow';
+  flake.textContent = snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+  flake.style.left = Math.random() * 100 + 'vw';
+  flake.style.fontSize = (9 + Math.random() * 21) + 'px';
+  flake.style.opacity = .35 + Math.random() * .65;
+  flake.style.setProperty('--drift', (Math.random() * 100 - 50) + 'px');
+  const duration = 5 + Math.random() * 8;
+  flake.style.animationDuration = duration + 's';
+  document.body.appendChild(flake);
+  setTimeout(() => flake.remove(), duration * 1000 + 300);
+}
+for (let i = 0; i < 22; i++) setTimeout(makeSnow, i * 90);
+setInterval(makeSnow, 145);
+</script>
+</body>
+</html>
